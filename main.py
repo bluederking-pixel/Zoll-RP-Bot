@@ -2,5 +2,5 @@ import discord
 from discord.ext import commands
 intents = discord.default()
 intents.message_content = true
-bot = commands.bot(command_prefix!, intents = intents)
+Bot = commands.bot(command_prefix!, intents = intents)
 bot.run"MTU4NTI5MDM1MjUzMTczODc0Ng.GzfbWu.dmVVerFhYaWJ5B1Ud429s0u3Fl0u3lcIgT7l5A"
