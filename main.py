@@ -1,7 +1,7 @@
 from flask import Flask
 import threading
 app = Flask(__name__)
-@app.route"/"
+@app.route("/")
 def index():
 return "bot is alive"
 def run():
