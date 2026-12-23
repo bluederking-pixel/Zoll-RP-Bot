@@ -5,7 +5,7 @@ app = Flask(__name__)
 def index():
     return "bot is alive"
 def run():
-  app.run(host="0.0.0.0",)
+  app.run(host="0.0.0.0",("PORT", 5000))
   threading.Thread(target=run) .start()
 import os
 import discord 
