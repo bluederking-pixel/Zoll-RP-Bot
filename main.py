@@ -3,6 +3,7 @@ import sqlite3
 import discord
 from discord import app_commands
 from discord.ext import commands
+from datetime import timedelta
 
 TOKEN = os.getenv("DISCORD_TOKEN")
 GUILD_ID = int(os.getenv("GUILD_ID", "0"))
@@ -476,7 +477,6 @@ async def ban_member(
     await send_log(interaction.guild, f"Ban: {member} | {reason}")
 
 
-bot.add_view(CloseTicketView())
-bot.add_view(ApplicationView())
+
 
 bot.run(TOKEN)
